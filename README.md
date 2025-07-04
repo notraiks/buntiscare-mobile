@@ -55,6 +55,10 @@ cd ../backend   # For the backend (open with IntelliJ IDEA)
 1. After you finished editing your codes, enter this command in the terminal:
 
 ```bash
+cd frontend/backend
+```
+
+```bash
 git add .                 #all files and folders will be pushed
 
 git add <specific_file>   #Only a specific file will be pushed
@@ -69,6 +73,19 @@ git commit -m "short comments like Fixed: Login Feature"
 3. Push to GitHub:
 
 ```bash
+git push origin main
+```
+
+4. If frontend and backend has changes do (for buntiscare-mobile main repository):
+
+```bash
+# Stage the submodule pointer updates
+git add frontend backend
+
+# Commit the updated references
+git commit -m "Update submodules: frontend and backend to latest commits"
+
+# Push to GitHub
 git push origin main
 ```
 
