@@ -126,3 +126,18 @@ git push origin feature/login-form
 
 - Click “Create Pull Request”
 
+<br>
+
+## Updating the Root Repository when Submodules Change
+If you ever see the submodules in a detached HEAD or pointing to an old commit, bump them in one go:
+```bash
+# Bring each submodule to the tip of 'main'
+git submodule foreach 'git fetch && git checkout main && git pull'
+
+# Stage the pointer updates in the root
+git add frontend backend
+
+# Commit and push
+git commit -m "Bump submodules to latest main"
+git push origin main
+```
