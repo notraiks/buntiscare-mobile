@@ -16,7 +16,7 @@ This is the **main project repository** for BuntisCare that contains both the **
 |------|-----------------|--------------|
 | **Git** | version control, submodules | <https://git-scm.com/downloads> |
 | **Node ≥ 18** | runs the Expo / React Native tool-chain | <https://nodejs.org> |
-| **Java 17 JDK** | builds & runs the Spring Boot backend | <https://adoptium.net> |
+| **OpenJDK 17.0.15 LTS** | builds & runs the Spring Boot backend | <https://learn.microsoft.com/en-us/java/openjdk/download> |
 | **Android Studio** | Android emulator; physical devices work without it | <https://developer.android.com/studio> |
 
 > **Tip (Windows):** Use **WSL 2** or **Git Bash** to avoid path-related pain.
