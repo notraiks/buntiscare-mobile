@@ -1,12 +1,12 @@
-# Application Development Final Project - buntiscare-mobile
+# How to run the Project
 
 This is the **main project repository** for BuntisCare that contains both the **Frontend** and **Backend** as submodules.
 
 >**IMPORTANT**: You must have access to all 3 repositories:
 > **One repo, three directories.**  
-> - 🗂 **buntiscare-mobile** ← you are here (meta-repo)  
-> - 📱 **frontend**          (React Native + Expo)  
-> - ☕ **backend**           (Spring Boot + PostgreSQL)
+> - **buntiscare-mobile** ← you are here (meta-repo)  
+> - **frontend**          (React Native, Expo)  
+> - **backend**           (.NET, PostgreSQL)
 
 ---
 
@@ -16,14 +16,12 @@ This is the **main project repository** for BuntisCare that contains both the **
 |------|-----------------|--------------|
 | **Git** | version control, submodules | <https://git-scm.com/downloads> |
 | **Node ≥ 18** | runs the Expo / React Native tool-chain | <https://nodejs.org> |
-| **OpenJDK 17.0.15 LTS** | builds & runs the Spring Boot backend | <https://learn.microsoft.com/en-us/java/openjdk/download> |
+| **.NET** | builds & runs the backend | <https://dotnet.microsoft.com/en-us/download> |
 | **Android Studio** | Android emulator; physical devices work without it | <https://developer.android.com/studio> |
-
-> **Tip (Windows):** Use **WSL 2** or **Git Bash** to avoid path-related pain.
 
 ---
 
-## Clone the project  (one time only)
+## Clone the project
 
 ```bash
 # open a terminal, cd where you want the repo, then:
@@ -37,9 +35,9 @@ cd buntiscare-mobile
 
 ---
 
-## Daily routine (do every time you start work)
+## Daily routine (For my team members)
 
-#### 1. Get the latest code (root + submodules)
+#### 1. Get the latest code (root and submodules)
 
 ```bash
 git pull origin main
@@ -55,18 +53,17 @@ npm install
 
 npx expo start
 # run the app; QR code works on real phones
-
 -----------------------------------------------------------
 
 cd backend
 
-./mvnw spring-boot:run
+dotnet run
 # run the backend and database
 ```
 
 ---
 
-## Saving your work
+## Saving your work (For my team members)
 
 #### A. When making changes inside a submodule (``frontend`` or ``backend``)
 
@@ -114,14 +111,3 @@ git push origin feature/user-registration
 2. Fill in title + description → **Create pull request**
 
 ---
-
-# TROUBLESHOOTING & ERRORS
-<br>
-
-| Error message                                   | What it means                                       | Quick fix                                  |
-|-------------------------------------------------|-----------------------------------------------------|--------------------------------------------|
-| `Updates were rejected… fetch first`            | You’re behind `origin/main`.                        | `git pull --rebase` *(then re-push)*       |
-| `fatal: refusing to merge unrelated histories`  | Submodule cloned without `--recurse-submodules`.    | Delete the folder and re-clone with flag.  |
-| **Need to force-push**                          | *Only if you **know** history can be rewritten.*    | `git push --force-with-lease`              |
-
-## IF IT DOESN'T WORK, AT LEAST YOU TRIED. SI GOD NA ANG BAHALA HAHAHAHAHAHAHAHAHA
